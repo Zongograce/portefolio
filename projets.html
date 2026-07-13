@@ -8,6 +8,20 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
   <link href="style.css" rel="stylesheet" />
   <script src="script.js" defer></script>
+  <style>
+    .visuels-gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
+    .visuels-gallery img { width: 100%; height: auto; display: block; border-radius: 6px; border: 1px solid rgba(201,168,76,0.18); }
+    .bannieres-list { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+    .bannieres-list img { width: 100%; height: auto; display: block; border-radius: 6px; border: 1px solid rgba(201,168,76,0.18); }
+    details.visuels-bloc { margin-top: 1.5rem; border: 1px solid rgba(201,168,76,0.25); border-radius: 6px; background: rgba(255,255,255,0.02); }
+    details.visuels-bloc summary { cursor: pointer; list-style: none; padding: 1.1rem 1.4rem; font-family: 'Playfair Display', serif; font-size: 1.15rem; color: #f5f3ee; display: flex; align-items: center; justify-content: space-between; }
+    details.visuels-bloc summary::-webkit-details-marker { display: none; }
+    details.visuels-bloc summary::after { content: '+'; color: #c9a84c; font-size: 1.5rem; font-family: 'DM Sans', sans-serif; transition: transform 0.25s; }
+    details.visuels-bloc[open] summary::after { transform: rotate(45deg); }
+    details.visuels-bloc summary:hover { color: #c9a84c; }
+    details.visuels-bloc .bloc-inner { padding: 0.25rem 1.4rem 1.4rem; }
+    @media (max-width: 700px) { .visuels-gallery { grid-template-columns: 1fr; } }
+  </style>
 </head>
 <body>
   <nav>
@@ -38,14 +52,34 @@
         <span class="section-tag">Réalisations</span>
         <h2 class="section-title">Mes créations visuelles</h2>
         <div class="section-line"></div>
-        <iframe src="visuel_recette.pdf" type="application/pdf" class="projet-graph" loading="lazy" title="Visuel recette"></iframe>
-        <br /><br />
-        <iframe src="banniere_email_rip.pdf" type="application/pdf" class="projet-graph" loading="lazy" title="Bannière email Ripayon"></iframe>
-        <br /><br />
-        <iframe src="post_insta_versus.pdf" type="application/pdf" class="projet-graph" loading="lazy" title="Post Instagram Versus"></iframe>
-        <br /><br />
-        <iframe src="menu_rentree.pdf" type="application/pdf" class="projet-graph" loading="lazy" title="Menu de rentrée"></iframe>
-      </div>
+        <details class="visuels-bloc" open>
+          <summary>Visuels réseaux sociaux &amp; print</summary>
+          <div class="bloc-inner">
+            <div class="visuels-gallery">
+              <img src="v1.jpg" loading="lazy" alt="Recette mousse au chocolat - ingredients" />
+              <img src="v2.jpg" loading="lazy" alt="Recette mousse au chocolat - preparation" />
+              <img src="v3.jpg" loading="lazy" alt="Post Instagram versus - etes-vous plutot" />
+              <img src="v4.jpg" loading="lazy" alt="Post Instagram versus - plats" />
+              <img src="v5.jpg" loading="lazy" alt="Menu special rentree - assiette" />
+              <img src="v6.jpg" loading="lazy" alt="Menu special rentree - mains" />
+              <img src="img1.png" loading="lazy" alt="Illustration Ripayon - table et plats" />
+              <img src="img2.png" loading="lazy" alt="Mes 5 resolutions Ripayon de la rentree" />
+            </div>
+          </div>
+        </details>
+        <details class="visuels-bloc">
+          <summary>Bannières email</summary>
+          <div class="bloc-inner">
+            <div class="bannieres-list">
+              <img src="ban1.jpg" loading="lazy" alt="Banniere email - livraisons velo cargo" />
+              <img src="ban2.jpg" loading="lazy" alt="Banniere email - offre fingerfood" />
+              <img src="ban3.jpg" loading="lazy" alt="Banniere email - collegues autour d'un Ripayon" />
+              <img src="ban4.jpg" loading="lazy" alt="Banniere email - traiteur medaille" />
+              <img src="ban5.jpg" loading="lazy" alt="Banniere email - OM Summit merci" />
+            </div>
+          </div>
+        </details>
+            </div>
     </div>
   </section>
 
@@ -202,5 +236,12 @@
       <a href="index.html">Accueil</a>
     </div>
   </footer>
+  <script>
+    setTimeout(function () {
+      document.querySelectorAll('.reveal:not(.visible)').forEach(function (el) {
+        el.classList.add('visible');
+      });
+    }, 1000);
+  </script>
 </body>
 </html>

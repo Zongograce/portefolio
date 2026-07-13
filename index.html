@@ -7,7 +7,7 @@
   <title>Portfolio – Chargée de Communication</title>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
   <link href="style.css" rel="stylesheet" />
-  <script src="script.js" async></script>
+  <script src="script.js" defer></script>
 </head>
 <body>
 
@@ -304,5 +304,12 @@
   </footer>
 
 
+  <script>
+    setTimeout(function () {
+      document.querySelectorAll('.reveal:not(.visible)').forEach(function (el) {
+        el.classList.add('visible');
+      });
+    }, 1000);
+  </script>
 </body>
 </html>
