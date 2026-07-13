@@ -8,6 +8,12 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
   <link href="style.css" rel="stylesheet" />
   <script src="script.js" defer></script>
+  <style>
+    .visuels-gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; margin-top: 1.75rem; }
+    .visuels-gallery img { width: 100%; height: auto; display: block; border-radius: 6px; border: 1px solid rgba(201,168,76,0.18); }
+    .visuels-gallery img.wide { grid-column: 1 / -1; }
+    @media (max-width: 700px) { .visuels-gallery { grid-template-columns: 1fr; } }
+  </style>
 </head>
 <body>
   <nav>
@@ -38,18 +44,15 @@
         <span class="section-tag">Réalisations</span>
         <h2 class="section-title">Mes créations visuelles</h2>
         <div class="section-line"></div>
-        <iframe src="pdf1.pdf" type="application/pdf" class="projet-graph" loading="lazy" title="Visuel recette"></iframe>
-        <br /><br />
-        <iframe src="pdf2.pdf" type="application/pdf" class="projet-graph" loading="lazy" title="Bannière email Ripayon"></iframe>
-        <br /><br />
-        <iframe src="post_insta_versus.pdf" type="application/pdf" class="projet-graph" loading="lazy" title="Post Instagram Versus"></iframe>
-        <br /><br />
-        <iframe src="pdf3.pdf" type="application/pdf" class="projet-graph" loading="lazy" title="Menu de rentrée"></iframe>
-        <br /><br />
-        <img src="img1.png" loading="lazy" alt="Illustration Ripayon - table et plats" style="display:block;width:100%;max-width:600px;height:auto;margin:0 auto;border-radius:4px;border:1px solid rgba(201,168,76,0.18);" />
-        <br /><br />
-        <img src="img2.png" loading="lazy" alt="Mes 5 résolutions Ripayon de la rentrée" style="display:block;width:100%;max-width:600px;height:auto;margin:0 auto;border-radius:4px;border:1px solid rgba(201,168,76,0.18);" />
-      </div>
+        <div class="visuels-gallery">
+          <img src="img3.jpg" loading="lazy" alt="Recette - La mousse au chocolat" />
+          <img src="img5.jpg" loading="lazy" alt="Post Instagram - Versus plats" />
+          <img src="img6.jpg" loading="lazy" alt="Menu special rentree" />
+          <img src="img1.png" loading="lazy" alt="Illustration Ripayon - table et plats" />
+          <img src="img2.png" loading="lazy" alt="Mes 5 resolutions Ripayon de la rentree" />
+          <img src="img4.jpg" class="wide" loading="lazy" alt="Banniere email Ripayon" />
+        </div>
+            </div>
     </div>
   </section>
 
