@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio – Chargée de Communication</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link href="style.css" rel="stylesheet" />
+  <script src="script.js" async></script>
+</head>
+<body>
+
+  <!-- NAV -->
+
+  <nav>
+    <div class="nav-logo">Grace ZONGO</div>
+    <ul class="nav-links">
+      <li><a href="projets.html">Projets</a></li>
+      <li><a href="#parcours">Parcours</a></li>
+      <li><a href="#competences">Compétences</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button id="icone_burger" onclick="menuOuvrant()">
+      <div id="burger_head"></div>
+      <div id="burger_mid"></div>
+      <div id="burger_foot"></div>
+    </button>
+    <ul id="liste_elements">
+      <li><a href="projets.html">Projets</a></li>
+      <li><a href="#parcours">Parcours</a></li>
+      <li><a href="#competences">Compétences</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-line"></div>
+    <div class="hero-display"><div class="hero-content">
+      <h1>Créer. <span>Communiquer.</span> Convaincre.</h1>
+      <p class="hero-desc">
+        Passionnée par la communication digitale, je conçois des stratégies de contenu percutantes et des visuels qui marquent les esprits. De la création graphique à l'analyse des performances, je pilote votre communication de A à Z.
+      </p>
+      
+      </div>
+      <div class="div_image_portfolio"><img src="photo.jpeg" class="image_portfolio" />
+      <span class="hero-tag">Chargée de Communication · Disponible en CDI</span></div></div>
+      <div class="div_hero_stats"><div class="hero-stats">
+        <div class="stat">
+         <div class="stat-num">2+</div>
+          <div class="stat-label">Ans d'expérience</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">5+</div>
+          <div class="stat-label">Outils maîtrisés</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">100%</div>
+          <div class="stat-label">Investie</div>
+        </div>
+      </div>
+  </div>
+    <div class="hero-cta" id="boutons_action_debut">
+        <a href="#projets" class="btn btn-primary">Voir mes projets</a>
+        <a href="#contact" class="btn btn-outline">Me contacter</a>
+      </div>
+  </section>
+
+  <!-- PROJETS -->
+
+  <section id="projets">
+    <div class="max-w">
+      <div class="section-header reveal">
+        <span class="section-tag">Réalisations</span>
+        <h2 class="section-title">Mes Projets</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="projets-grid">
+        <div class="projet-card reveal">
+          <div class="projet-cat">Gestion des Réseaux sociaux</div>
+          <div class="projet-title">Création de visuels et vidéos attractives – Ripayon</div>
+          <p class="projet-desc">Mise en place d'une stratégie de contenu mensuelle, création de visuels et rédaction de posts. Résultat : +20% d'abonnés en 6 mois.</p>
+          <div class="projet-tags">
+            <span class="tag">Instagram
+            </span>
+            <span class="tag">Canva</span>
+            <span class="tag">capcut</span>
+          </div>
+        </div>
+        <div class="projet-card reveal">
+          <div class="projet-cat">Communication digitale</div>
+          <div class="projet-title">Rédaction de +50 pages optimisées SEO – AZAPP</div>
+          <p class="projet-desc">Création de contenus rédactionnels pour le compte des clients de AZAPP sur des pages de services, des landing pzge et des blog</p>
+          <div class="projet-tags">
+            <span class="tag">Wordpress</span>
+            <span class="tag">Google Analytics</span>
+            <span class="tag">SEMrush</span>
+          </div>
+        </div>
+        <div class="projet-card reveal">
+          <div class="projet-cat">Identité visuelle</div>
+          <div class="projet-title">Charte graphique – Projets indépendants</div>
+          <p class="projet-desc">Création d'une charte graphique complète : logo, typographies, palette de couleurs et déclinaisons print et digital.</p>
+          <div class="projet-tags">
+            <span class="tag">Photoshop</span>
+            <span class="tag">Illustrator</span>
+            <span class="tag">Branding</span>
+          </div>
+        </div>
+        <div class="projet-card reveal">
+          <div class="projet-cat">Web & SEO</div>
+          <div class="projet-title">Optimisation SEO – NEW GENERATION AGENCY & AZZAP</div>
+          <p class="projet-desc">Audit et optimisation SEO des sites de clients : réécriture des balises, création de contenus optimisés, suivi via Google Analytics.</p>
+          <div class="projet-tags">
+            <span class="tag">WordPress</span>
+            <span class="tag">SEO</span>
+            <span class="tag">Google Analytics</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARCOURS -->
+
+  <section id="parcours">
+    <div class="max-w">
+      <div class="section-header reveal">
+        <span class="section-tag">Mon histoire</span>
+        <h2 class="section-title">Expériences professionnelles</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-date">2025 – 2026</div>
+          <div class="timeline-role">Chargée SEO</div>
+          <div class="timeline-company">AZAPP · Alternance</div>
+          <p class="timeline-desc">Audit, Veuille et rédaction de contenus SEO pour le compte de clients de différents corps de métiers; afin d'adapter le contenu à leurs besoins.</p>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-date">2023 - 2025</div>
+          <div class="timeline-role">Chargée Marketing et Communication</div>
+          <div class="timeline-company">RIPAYON· Alternance</div>
+          <p class="timeline-desc">Création de supports print et digitaux, community management de RIPAYON, rédaction de briefs créatifs.</p>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-date">2022 – 2023</div>
+          <div class="timeline-role">Cheffe de projet digital</div>
+          <div class="timeline-company">New Generation Agency · Stage et Alternance</div>
+          <p class="timeline-desc">Audit et optimisation de sites web, Analyse SEO via <strong>Google Analytics</strong> et <strong>SEMrush</strong> , Gestion des réseaux sociaux, Rédaction des articles SEO et élaboration des rapports SEO.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPÉTENCES -->
+
+  <section id="competences">
+    <div class="max-w">
+      <div class="section-header reveal">
+        <span class="section-tag">Savoir-faire</span>
+        <h2 class="section-title">Compétences</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="competences-grid">
+        <div class="competence-group reveal">
+          <div class="competence-group-title">Création & Design</div>
+          <div class="skill-item">
+            <span class="skill-name">Adobe Photoshop</span>
+            <div class="skill-bar-wrap"><div class="skill-bar" data-width="85%"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Adobe InDesign</span>
+            <div class="skill-bar-wrap"><div class="skill-bar" data-width="80%"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Canva</span>
+            <div class="skill-bar-wrap"><div class="skill-bar" data-width="95%"></div></div>
+          </div>
+        </div>
+        <div class="competence-group reveal">
+          <div class="competence-group-title">Digital & Web</div>
+          <div class="skill-item">
+            <span class="skill-name">WordPress / CMS</span>
+            <div class="skill-bar-wrap"><div class="skill-bar" data-width="80%"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Google Analytics</span>
+            <div class="skill-bar-wrap"><div class="skill-bar" data-width="70%"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">SEO</span>
+            <div class="skill-bar-wrap"><div class="skill-bar" data-width="65%"></div></div>
+          </div>
+        </div>
+        <div class="competence-group reveal">
+          <div class="competence-group-title">Réseaux sociaux</div>
+          <div class="skill-item">
+            <span class="skill-name">Meta (Facebook / Instagram)</span>
+            <div class="skill-bar-wrap"><div class="skill-bar" data-width="90%"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">LinkedIn</span>
+            <div class="skill-bar-wrap"><div class="skill-bar" data-width="85%"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Community Management</span>
+            <div class="skill-bar-wrap"><div class="skill-bar" data-width="88%"></div></div>
+          </div>
+        </div>
+        <div class="competence-group reveal">
+          <div class="competence-group-title">Rédaction & Stratégie</div>
+          <div class="skill-item">
+            <span class="skill-name">Copywriting</span>
+            <div class="skill-bar-wrap"><div class="skill-bar" data-width="85%"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Stratégie éditoriale</span>
+            <div class="skill-bar-wrap"><div class="skill-bar" data-width="75%"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Gestion de projet</span>
+            <div class="skill-bar-wrap"><div class="skill-bar" data-width="78%"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+
+  <section id="contact">
+    <div class="contact-bg"></div>
+    <div class="max-w">
+      <div class="section-header reveal">
+        <span class="section-tag">Travaillons ensemble</span>
+        <h2 class="section-title">Me Contacter</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="contact-inner">
+        <div class="contact-info reveal">
+          <h3>Prête à rejoindre votre équipe</h3>
+          <p>Je suis activement à la recherche d'un CDI en tant que Chargée de Communication. N'hésitez pas à me contacter pour échanger sur vos besoins.</p>
+          <div class="contact-detail">
+            <div class="contact-icon">✉</div>
+            <span><a href="mailto:zongolydie21@gmail.com" target="_blank" class="lien_mail">zongolydie21@gmail.com</a></span>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-icon">☎</div>
+            <span>+33 7 79 49 76 75</span>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-icon">in</div>
+            <span><a href="https://www.linkedin.com/in/grace-lydie-zongo" target="_blank" class="lien_linkedin">Mon profil</a></span>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-icon">📍</div>
+            <span>Argenteuil, France · Mobilité possible</span>
+          </div>
+        </div>
+        <form class="reveal" method="post" action="contact.php" name="contact_form" onsubmit="event.preventDefault(); sendForm();">
+
+          <div id="contact-form">
+            <div class="form-group">
+              <label>Votre nom</label>
+              <input type="text" placeholder="John Doe" class="espace_form" required/>
+            </div>
+            <div class="form-group">
+              <label>Votre email</label>
+              <input type="email" placeholder="johndoe@entreprise.com" class="espace_form" required/>
+            </div>
+            <div class="form-group">
+              <label>Votre entreprise</label>
+              <input type="text" placeholder="Entreprise SAS" class="espace_form" required/>
+            </div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea placeholder="Bonjour, je souhaite vous proposer..." class="espace_form" required></textarea>
+            </div>
+            <button class="btn btn-primary" onclick="sendForm()" style="width:100%" type="submit">Envoyer le message</button>
+          </div>
+          <div class="form-success" id="form-success">
+            ✦ Message envoyé avec succès !<br/>
+            <span style="font-family:'DM Sans',sans-serif;font-size:0.9rem;color:rgba(245,243,238,0.6);font-weight:300">Je vous répondrai dans les plus brefs délais.</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+    <div class="footer-logo">Grace ZONGO</div>
+    <div class="footer-copy">© 2026 · Tous droits réservés</div>
+    <div class="footer-links">
+      <a href="#hero">Accueil</a>
+      <a href="projets.html">Projets</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </footer>
+
+
+</body>
+</html>
