@@ -261,26 +261,26 @@
             <span>Argenteuil, France · Mobilité possible</span>
           </div>
         </div>
-        <form class="reveal" method="post" action="contact.php" name="contact_form" onsubmit="event.preventDefault(); sendForm();">
+        <form class="reveal" method="POST" action="https://formspree.io/f/xlgqebzw" name="contact_form">
 
           <div id="contact-form">
             <div class="form-group">
               <label>Votre nom</label>
-              <input type="text" placeholder="John Doe" class="espace_form" required/>
+              <input type="text" name="nom" placeholder="John Doe" class="espace_form" required/>
             </div>
             <div class="form-group">
               <label>Votre email</label>
-              <input type="email" placeholder="johndoe@entreprise.com" class="espace_form" required/>
+              <input type="email" name="email" placeholder="johndoe@entreprise.com" class="espace_form" required/>
             </div>
             <div class="form-group">
               <label>Votre entreprise</label>
-              <input type="text" placeholder="Entreprise SAS" class="espace_form" required/>
+              <input type="text" name="entreprise" placeholder="Entreprise SAS" class="espace_form" required/>
             </div>
             <div class="form-group">
               <label>Message</label>
-              <textarea placeholder="Bonjour, je souhaite vous proposer..." class="espace_form" required></textarea>
+              <textarea name="message" placeholder="Bonjour, je souhaite vous proposer..." class="espace_form" required></textarea>
             </div>
-            <button class="btn btn-primary" onclick="sendForm()" style="width:100%" type="submit">Envoyer le message</button>
+            <button class="btn btn-primary" style="width:100%" type="submit">Envoyer le message</button>
           </div>
           <div class="form-success" id="form-success">
             ✦ Message envoyé avec succès !<br/>
